@@ -1,0 +1,6 @@
+{
+  "name": "하루마무리 공부노트",
+  "description": "기숙사 생활 고등학생을 위한 부담 없는 3분 하루 공부 기록 및 복습 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
